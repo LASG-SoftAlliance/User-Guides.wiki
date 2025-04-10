@@ -1,21 +1,27 @@
 ## How To Generate a Bill
 
-Before bill generation, ensure you have all the required details: Customer information (PayerID or fullname/corporate name), items. See this page to create a customer.
+Before bill creation, ensure you have all the required details: Customer information (PayerID or fullname/corporate name), items. See this page to create a customer.
 
 When all is ready, proceed to create a bill. See the image below:
 
 ![image](https://github.com/user-attachments/assets/13b3effd-ef73-429c-a842-fed76b45ba18)
 
 
+ > Note the page above is defaulted to individual customer search. Use ****Switch to Corporate Search**** for non-individual.
 
 1. Navigate to ****Manage Bill**** >> ****Create Bill****. 
 2. Select the search parameter (PayerID, NIN/RC, or name).
 3. Input the parameter into the search box.
 4. Click on Search. This should return the customer record.
 5. Open the customer details page using the __"view"__ icon.
- > Note the page is defaulted to individual customer search.
 
-![image](https://github.com/user-attachments/assets/d79442f2-93ea-4303-ba14-046d96793354)
+
+The customer details page shown below displays a customer's transaction history. From this page you can also view outstanding bills and payments made.
+
+
+
+![image](https://github.com/user-attachments/assets/32ce74e8-3c68-450c-aa0f-c9a148c9e958)
+
 
 The customer details page above displays a customer's transaction history. From this page you can also view outstanding bills and payments made.
 

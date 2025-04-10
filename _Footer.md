@@ -1,1 +1,1 @@
-                                                     ****Powered By SoftAlliance****
+                                                        Powered By SoftAlliance

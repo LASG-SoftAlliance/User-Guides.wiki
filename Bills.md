@@ -10,7 +10,7 @@ When all is ready, proceed to create a bill. See the image below:
 
  > Note the page above is defaulted to individual customer search. Use ****Switch to Corporate Search**** for non-individual.
 
-1. Navigate to ****Manage Bill**** >> ****Create Bill****. 
+1. Navigate to ****Manage Bills**** >> ****Create Bill****. 
 2. Select the search parameter (PayerID, NIN/RC, or name).
 3. Input the parameter into the search box.
 4. Click on Search. This should return the customer record.
@@ -36,3 +36,16 @@ The customer details page shown below displays a customer's transaction history.
 > Note: The bill document contains multiple payment links for ease of bill payment. 
 
 ![image](https://github.com/user-attachments/assets/1875088c-eea1-4638-b79c-457458177050)
+
+
+## Bill History
+
+As a Billing Officer, you can view details of all bills generated from your account. To do this, ensure you are logged in and then follow the steps below:
+
+1. Navigate to ****Manage Bills**** >> ****Bill History****. This displays a bills report.
+2. Use the search parameter (PayerID or name)
+3. Input the parameter into the search box. The page should bring up the required bill records as shown below:
+
+![image](https://github.com/user-attachments/assets/e00600b1-45ae-4f9f-8820-68f4c63e73ed)
+
+4. Click on Search. This should return the customer record.

@@ -48,4 +48,3 @@ As a Billing Officer, you can view details of all bills generated from your acco
 
 ![image](https://github.com/user-attachments/assets/e00600b1-45ae-4f9f-8820-68f4c63e73ed)
 
-4. Click on Search. This should return the customer record.

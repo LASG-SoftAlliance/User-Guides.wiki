@@ -1,4 +1,4 @@
-Products are items used for bill generation by the MDAs. They are created in Oracle EBS and imported into the LASG CBS application integration.
+Products are items used for bill generation by the MDAs. They are created in Oracle EBS and imported into the LASG CBS application via integration.
 This guide focuses on how account officers within an MDA can update the tariff of items. 
 > NOTE: To update a tariff, you must have the responsiblity.
 
